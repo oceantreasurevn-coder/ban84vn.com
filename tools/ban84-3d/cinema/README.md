@@ -30,3 +30,8 @@ Bản web dọc 720×1280, 30 fps đầu ra, H.264/AAC, faststart. Bản xem th�
 Mặc định: 10 phòng × 30 đêm = 300 đêm phòng; chi phí cố định 105 triệu đồng/tháng, phần còn lại mỗi đêm bán được 500.000đ, cần 210 đêm (70%). Số liệu giả định, không phải con số của M Village. Nếu chỉnh dữ liệu trong `../pilot.json`, truyền cùng `--pilot ../pilot.json` cho cả hai lệnh. Cảnh lịch hiện cố định 30 ô. Đọc công thức gốc tại [SBA](https://www.sba.gov/counseling/plan-your-business/break-even-point-calculator/).
 
 Trang mới nằm ở `review/3d-hoa-von/cinema/`, có điều khiển từng cảnh và đường dẫn về bản đầu để so sánh. Trang xem thử có `noindex`, không nối vào RSS, sitemap, homepage, Make/Postiz hoặc quy trình phát hành. Bản xem thử nằm trên nhánh riêng, không phải URL web live. Mở bằng máy chủ tĩnh cục bộ từ gốc kho để xem phụ đề WebVTT và chức năng chọn cảnh.
+
+### Cinema player
+Serve the repository root over HTTP and open `review/3d-hoa-von/cinema/`. The player keeps the original 24-second MP4 mounted across all four shots. The editorial rail and palette follow its rendered media time at 5.90, 11.43 and 16.95 seconds (midpoints of the baked cuts); the 70% reveal waits until 19.55. Chapter thumbnails come from the original footage. No duplicate video requests are triggered by the automatic scene changes.
+
+The viewing surface is responsive and keeps the portrait framing. Manual playback, seek, replay, mute and optional Vietnamese sound captions work without external dependencies. Browsers without per-frame callbacks use media events, reduced motion turns off interface transitions, and native video controls remain available without JavaScript.
