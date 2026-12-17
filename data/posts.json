@@ -1,5 +1,199 @@
 [
  {
+  "key": "usd-tang-gia-ai-chiu-tac-dong-17122026-20261217-1217k1726",
+  "slug": "usd-tang-gia-ai-chiu-tac-dong-17122026",
+  "cat": "kinh-te",
+  "title": "USD tăng giá, ai chịu tác động?",
+  "title_long": "USD tăng giá, ai chịu tác động?",
+  "date": "2026-12-17T17:36:00",
+  "date_iso": "2026-12-17T17:36:00",
+  "fb_video": "1742919520579496",
+  "audience": "Hộ gia đình, cửa hàng và doanh nghiệp có giao dịch bằng USD",
+  "lead": "Sáng 17/12, giá bán USD tại Vietcombank tăng 30 đồng so với sáng hôm trước. Mua 2.000 USD để đóng học phí có thể tốn thêm 60.000 đồng. Vì sao giá hàng trên kệ vẫn có thể giữ nguyên?",
+  "front_body": "Mua 2.000 USD có thể tốn thêm 60.000 đồng",
+  "points": [
+   [
+    "Tỷ giá tăng 0,11% có đáng lo?",
+    "Hai bảng giá tại một ngân hàng chưa đủ để kết luận có cú sốc tỷ giá."
+   ],
+   [
+    "Vì sao cùng đổi 2.000 USD, hai gia đình lại chịu tác động trái ngược?",
+    "Một nhà mua USD để đóng học phí, nhà kia bán USD nhận từ người thân."
+   ],
+   [
+    "Khi nào giá nhập cao hơn sẽ ảnh hưởng đến người mua?",
+    "Còn tùy ngày thanh toán và cách cửa hàng chia sẻ phần chi phí tăng thêm."
+   ],
+   [
+    "Doanh nghiệp nào chịu áp lực lớn nhất?",
+    "Doanh nghiệp thu VND và sắp phải trả một khoản lớn bằng USD."
+   ]
+  ],
+  "closing_question": "Nếu vừa có khoản thu vừa có khoản phải trả bằng USD, bạn có nhận được tiền trước ngày thanh toán không?",
+  "claims": [
+   {
+    "url": "https://vov.vn/thi-truong/ty-gia-usd-hom-nay-1612-gia-ban-usd-tai-cac-ngan-hang-bien-dong-trai-chieu-post1358775.vov",
+    "publisher": "vov.vn",
+    "text": "Bảng Vietcombank buổi sáng ghi giá bán 26.240 và giá mua chuyển khoản 25.860 đồng/USD.",
+    "period": "VOV · 16/12/2026, 10:34"
+   },
+   {
+    "url": "https://vov.vn/thi-truong/ty-gia-usd-hom-nay-1712-ty-gia-trung-tam-giam-con-25717-dongusd-post1359022.vov",
+    "publisher": "vov.vn",
+    "text": "Bảng Vietcombank buổi sáng ghi giá bán 26.270 và giá mua chuyển khoản 25.890 đồng/USD. Cả hai tăng 30 đồng so với sáng 16/12.",
+    "period": "VOV · 17/12/2026, 09:19"
+   },
+   {
+    "url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-16-12-2026-.html",
+    "publisher": "vira.org.vn",
+    "text": "Tỷ giá trung tâm ngày 15/12 là 25.701 đồng/USD, giảm 3 đồng từ mức 25.704 ngày 14/12.",
+    "period": "VIRA · 16/12/2026"
+   },
+   {
+    "url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-17-12-2026-.html",
+    "publisher": "vira.org.vn",
+    "text": "Ngày 16/12, tỷ giá trung tâm là 25.707 đồng/USD. NHNN chào mua USD giao ngay và bán lại sau 63 ngày, tối đa 1 tỷ USD, ngày giá trị 17/12.",
+    "period": "VIRA · 17/12/2026"
+   },
+   {
+    "url": "https://www.vietinbank.vn/ca-nhan/cong-cu-tien-ich/ty-gia-khcn?p=2&t=chart",
+    "publisher": "vietinbank.vn",
+    "text": "Tỷ giá trung tâm 25.717 đồng/USD, cao hơn ngày 16/12 đúng 10 đồng. Bảng trực tuyến thay đổi theo ngày.",
+    "period": "VietinBank · 17/12/2026"
+   },
+   {
+    "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+    "publisher": "federalreserve.gov",
+    "text": "Trang 1 thông cáo FOMC xác nhận mức tăng 0,25 điểm phần trăm lên 4–4,25% và mục tiêu lạm phát 2%.",
+    "period": "Fed · 09/12/2026"
+   },
+   {
+    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
+    "publisher": "ecb.europa.eu",
+    "text": "ECB giữ nguyên ba lãi suất chủ chốt khi năng lượng đắt hơn làm tăng rủi ro lạm phát và giảm triển vọng tăng trưởng.",
+    "period": "ECB · 29/10/2026"
+   },
+   {
+    "url": "https://fred.stlouisfed.org/data/DGS2",
+    "publisher": "fred.stlouisfed.org",
+    "text": "Lợi suất trái phiếu chính phủ Mỹ kỳ hạn hai năm vào ngày 23/11 và 14/12/2026.",
+    "period": "FRED · Trái phiếu Mỹ"
+   },
+   {
+    "url": "https://www.bundesbank.de/resource/blob/772220/0d141c43d195cebf567657ba6f0fbd52/472B63F073F071307366337C94F8C870/rendbund-data.pdf",
+    "publisher": "bundesbank.de",
+    "text": "Lợi suất trái phiếu chính phủ Đức kỳ hạn hai năm trong cùng khoảng thời gian.",
+    "period": "Bundesbank · Trái phiếu Đức"
+   },
+   {
+    "url": "https://www.abnamro.com/research/en/our-research/fx-weekly-dollar-rally-vulnerable-to-year-end-profit-taking",
+    "publisher": "abnamro.com",
+    "text": "Lợi suất trái phiếu chính phủ Mỹ kỳ hạn hai năm tăng trong khi lợi suất Đức giảm, hỗ trợ USD so với euro.",
+    "period": "ABN AMRO · 15/12/2026"
+   },
+   {
+    "url": "https://www.mbs.com.vn/files/uploads/2026/12/Moneymarket_20261209.pdf",
+    "publisher": "mbs.com.vn",
+    "text": "Trang 1 phân tích nhu cầu ngoại tệ cho nhập khẩu và thanh toán cuối năm, cùng vai trò của xuất khẩu và vốn FDI.",
+    "period": "MBS Research · 09/12/2026"
+   },
+   {
+    "url": "https://www.nso.gov.vn/bai-top/2026/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-mot-va-11-thang-nam-2026/",
+    "publisher": "nso.gov.vn",
+    "text": "Số liệu sơ bộ mục 6b cho thấy Việt Nam xuất siêu hàng hóa 4,24 tỷ USD tháng 11 nhưng nhập siêu 7,81 tỷ USD trong 11 tháng.",
+    "period": "Cục Thống kê · 03/12/2026"
+   },
+   {
+    "url": "https://baochinhphu.vn/hop-bao-chinh-phu-thuong-ky-thang-11-2026-phat-trien-kinh-te-cong-tac-an-sinh-dip-cuoi-nam-duoc-quan-tam-102261202114846513.htm",
+    "publisher": "baochinhphu.vn",
+    "text": "Phó Thống đốc Phạm Thanh Hà giải thích cách điều hành tỷ giá linh hoạt và nhu cầu thanh toán, chi trả, nộp thuế dịp cuối năm.",
+    "period": "Họp báo Chính phủ · 02/12/2026"
+   },
+   {
+    "url": "https://vietnambiz.vn/nhnn-tiep-tuc-hoan-doi-toi-da-1-ty-usd-du-kien-bom-them-gan-24500-ty-dong-qua-tet-nguyen-dan-20261216103023813.htm",
+    "publisher": "vietnambiz.vn",
+    "text": "Nếu dùng hết hạn mức hoán đổi 63 ngày, ngân hàng có thể nhận tạm thời 24.465 tỷ đồng, hỗ trợ nhu cầu thanh toán qua Tết.",
+    "period": "VietnamBiz · 16/12/2026"
+   },
+   {
+    "url": "https://www.ecb.europa.eu/press/economic-bulletin/articles/2020/html/ecb.ebart202003_01~7fc0abdec2.en.html",
+    "publisher": "ecb.europa.eu",
+    "text": "Nghiên cứu tại khu vực đồng euro giải thích vì sao doanh nghiệp có thể chịu một phần chi phí tỷ giá. Các con số minh họa ở Việt Nam do BẢN84 giả định.",
+    "period": "ECB · Bản tin kinh tế số 3/2020"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://vov.vn/thi-truong/ty-gia-usd-hom-nay-1612-gia-ban-usd-tai-cac-ngan-hang-bien-dong-trai-chieu-post1358775.vov",
+    "publisher": "vov.vn"
+   },
+   {
+    "url": "https://vov.vn/thi-truong/ty-gia-usd-hom-nay-1712-ty-gia-trung-tam-giam-con-25717-dongusd-post1359022.vov",
+    "publisher": "vov.vn"
+   },
+   {
+    "url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-16-12-2026-.html",
+    "publisher": "vira.org.vn"
+   },
+   {
+    "url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-17-12-2026-.html",
+    "publisher": "vira.org.vn"
+   },
+   {
+    "url": "https://www.vietinbank.vn/ca-nhan/cong-cu-tien-ich/ty-gia-khcn?p=2&t=chart",
+    "publisher": "vietinbank.vn"
+   },
+   {
+    "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+    "publisher": "federalreserve.gov"
+   },
+   {
+    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
+    "publisher": "ecb.europa.eu"
+   },
+   {
+    "url": "https://fred.stlouisfed.org/data/DGS2",
+    "publisher": "fred.stlouisfed.org"
+   },
+   {
+    "url": "https://www.bundesbank.de/resource/blob/772220/0d141c43d195cebf567657ba6f0fbd52/472B63F073F071307366337C94F8C870/rendbund-data.pdf",
+    "publisher": "bundesbank.de"
+   },
+   {
+    "url": "https://www.abnamro.com/research/en/our-research/fx-weekly-dollar-rally-vulnerable-to-year-end-profit-taking",
+    "publisher": "abnamro.com"
+   },
+   {
+    "url": "https://www.mbs.com.vn/files/uploads/2026/12/Moneymarket_20261209.pdf",
+    "publisher": "mbs.com.vn"
+   },
+   {
+    "url": "https://www.nso.gov.vn/bai-top/2026/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-mot-va-11-thang-nam-2026/",
+    "publisher": "nso.gov.vn"
+   },
+   {
+    "url": "https://baochinhphu.vn/hop-bao-chinh-phu-thuong-ky-thang-11-2026-phat-trien-kinh-te-cong-tac-an-sinh-dip-cuoi-nam-duoc-quan-tam-102261202114846513.htm",
+    "publisher": "baochinhphu.vn"
+   },
+   {
+    "url": "https://vietnambiz.vn/nhnn-tiep-tuc-hoan-doi-toi-da-1-ty-usd-du-kien-bom-them-gan-24500-ty-dong-qua-tet-nguyen-dan-20261216103023813.htm",
+    "publisher": "vietnambiz.vn"
+   },
+   {
+    "url": "https://www.ecb.europa.eu/press/economic-bulletin/articles/2020/html/ecb.ebart202003_01~7fc0abdec2.en.html",
+    "publisher": "ecb.europa.eu"
+   }
+  ],
+  "words": 561,
+  "new": true,
+  "photo": {
+   "by": "Quang Nguyen Vinh",
+   "source": "Pexels",
+   "pos": "center",
+   "url": "https://www.pexels.com/photo/asian-woman-selling-seafood-on-street-market-3871758/"
+  }
+ },
+ {
   "key": "outlet-dau-tien-hang-viet-30-40-20260929-0929k1800",
   "slug": "outlet-dau-tien-hang-viet-30-40",
   "cat": "kinh-te",
